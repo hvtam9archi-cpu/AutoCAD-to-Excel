@@ -3,7 +3,7 @@
     <Platform Name="Any CPU" />
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="AutoCAD to Excel/AutoCAD to Excel.csproj">
+  <Project Path="AutoCAD to Excel/AutoCAD to Excel.csproj" Id="c1cf1eef-c6b2-45e5-aa50-301a7c14e497">
     <Platform Solution="*|x64" Project="x64" />
   </Project>
 </Solution>
